@@ -41,7 +41,8 @@ TICKERS = {
     "DLTR": "Dollar Tree", "BKR": "Baker Hughes", "GFS": "GlobalFoundries", "WBD": "Warner Bros. Discovery",
     "CSGP": "CoStar Group", "SIRI": "Sirius XM", "VRSK": "Verisk Analytics", "ALGN": "Align Tech",
     "EBAY": "eBay Inc.", "FANG": "Diamondback Energy", "ENPH": "Enphase Energy", "TEAM": "Atlassian Corp",
-    "ZM": "Zoom Video", "ZS": "Zscaler Inc.", "CRWD": "CrowdStrike", "DDOG": "Datadog Inc.", "SWKS": "Skyworks Solutions"
+    "ZM": "Zoom Video", "ZS": "Zscaler Inc.", "CRWD": "CrowdStrike", "DDOG": "Datadog Inc.", "SWKS": "Skyworks Solutions",
+    "ANT": "Anthrophic",
 }
 
 def get_stock_data(ticker_map):
